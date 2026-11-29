@@ -28,10 +28,6 @@ An early-warning engine for small importers, exporters and logistics firms. It t
 **Econium X** · *in design*
 An economics-specialised AI learning platform. Product requirements complete; architecture in progress.
 
-### 🎥 Teaching
-
-**The Thinking Economist** on YouTube: economics explained clearly, for everyone.
-
 ---
 
 ### 🧰 Toolkit
