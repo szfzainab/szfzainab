@@ -2,7 +2,7 @@
 
 **Economics × Data × Computer Science** at LUMS (Lahore University of Management Sciences) · Dean's List
 
-I build at the intersection of **rigorous economics** and **practical software**: research that anyone can reproduce, and products that turn economic signals into decisions.
+I build at the intersection of **rigorous economics** and **practical software**: research that anyone can reproduce.
 
 ---
 
