@@ -20,6 +20,9 @@ IV estimates using sales and excise taxes as instruments: a 10% price rise cuts 
 **[causalkit: Causal Inference from Scratch](https://github.com/szfzainab/causal-inference-toolkit)**
 DiD, event studies, IV (2SLS), regression discontinuity and synthetic control, built from linear algebra up. Every estimator is validated by simulation against a known true effect, and standard errors match `statsmodels` to 1e-6.
 
+**[Macro Shock Radar](https://github.com/szfzainab/macro-shock-radar)** · *MVP*
+An early-warning engine that turns oil, gas, gold and currency moves into prioritised, business-specific alerts.
+
 ---
 
 ### 🧰 Toolkit
