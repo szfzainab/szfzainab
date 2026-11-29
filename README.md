@@ -25,9 +25,6 @@ DiD, event studies, IV (2SLS), regression discontinuity and synthetic control, b
 **[Macro Shock Radar](https://github.com/szfzainab/macro-shock-radar)** · *MVP*
 An early-warning engine for small importers, exporters and logistics firms. It turns oil, gas, gold and currency moves into **prioritised alerts in each firm's own margin terms**, with suggested actions. Backtests show it would have raised CRITICAL alerts in June 2008 and March 2022. Streamlit dashboard, CLI and optional AI summaries.
 
-**Econium X** · *in design*
-An economics-specialised AI learning platform. Product requirements complete; architecture in progress.
-
 ---
 
 ### 🧰 Toolkit
